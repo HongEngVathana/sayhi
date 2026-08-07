@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Toeurng Sreyna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="relative">
+
+<div class="dot-grid"></div>
+
+<div class="blob" style="top:8%; left:4%; width:90px; height:90px; background:var(--mint-soft);"></div>
+<div class="blob" style="top:20%; right:6%; width:130px; height:130px; background:var(--lavender-soft); animation-name: float-slow;"></div>
+<div class="blob" style="top:65%; left:2%; width:70px; height:70px; background:var(--pink-soft);"></div>
+<div class="blob" style="bottom:8%; right:8%; width:100px; height:100px; background:var(--mint-soft); animation-name: float-slow;"></div>
+
+<header class="fixed top-3 left-3 right-3 md:top-5 md:left-8 md:right-8 z-50">
+  <div class="max-w-6xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between rounded-full border-[2.5px] shadow-[4px_4px_0_var(--ink)]" style="background:var(--cream); border-color:var(--ink);">
+    <a href="../index.html" class="font-display font-semibold text-lg tracking-tight flex items-center gap-2">
+      <span class="icon-badge wiggle" style="background:var(--pink-soft);"><i class="ri-sparkling-2-fill" style="color:var(--ink);"></i></span>
+      <span class="hidden sm:inline">Toeurng Sreyna</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm">
+      <a href="../index.html" class="nav-link px-2 py-1"><i class="ri-home-5-line"></i> Home</a>
+      <a href="../about/index.html" class="nav-link active px-2 py-1"><i class="ri-user-smile-line"></i> About</a>
+      <a href="../work/index.html" class="nav-link px-2 py-1"><i class="ri-briefcase-4-line"></i> Work</a>
+      <a href="../contact/index.html" class="nav-link px-2 py-1"><i class="ri-mail-heart-line"></i> Contact</a>
+    </nav>
+    <a href="../contact/index.html" class="hidden md:inline-flex items-center gap-2 btn-primary font-display font-medium text-sm px-5 py-2">
+      <i class="ri-hand-heart-line"></i> Say Hi
+    </a>
+    <button id="menuBtn" class="md:hidden w-9 h-9 flex flex-col items-center justify-center gap-1.5" aria-label="Toggle menu">
+      <span class="w-6 h-0.5 rounded-full" style="background:var(--ink);"></span>
+      <span class="w-6 h-0.5 rounded-full" style="background:var(--ink);"></span>
+    </button>
+  </div>
+  <div id="mobileMenu" class="md:hidden hidden flex-col text-sm mt-2 px-6 py-4 rounded-3xl border-[2.5px] shadow-[4px_4px_0_var(--ink)]" style="background:var(--cream); border-color:var(--ink);">
+    <a href="../index.html" class="py-2 font-display flex items-center gap-2" data-nav-mobile><i class="ri-home-5-line"></i> Home</a>
+    <a href="../about/index.html" class="py-2 font-display flex items-center gap-2" data-nav-mobile><i class="ri-user-smile-line"></i> About</a>
+    <a href="../work/index.html" class="py-2 font-display flex items-center gap-2" data-nav-mobile><i class="ri-briefcase-4-line"></i> Work</a>
+    <a href="../contact/index.html" class="py-2 font-display flex items-center gap-2" data-nav-mobile><i class="ri-mail-heart-line"></i> Contact</a>
+  </div>
+</header>
+
+<section class="relative z-10 px-6 md:px-10 pt-32 md:pt-40 pb-24 max-w-6xl mx-auto">
+  <div class="flex items-center gap-4 mb-14 reveal">
+    <span class="sticker"><i class="ri-heart-3-line"></i> about me</span>
+    <h1 class="font-display font-semibold text-3xl md:text-4xl">About</h1>
+  </div>
+
+  <div class="grid md:grid-cols-12 gap-10">
+    <div class="md:col-span-5 reveal">
+      <div class="card aspect-[4/5] w-full overflow-hidden relative" style="background:var(--lavender-soft);">
+        <img src="../assets/images/sreyna-portrait.png" alt="Toeurng Sreyna" class="w-full h-full object-cover">
+        <div class="absolute inset-x-0 bottom-0 p-6" style="background:linear-gradient(to top, rgba(74,63,53,0.75), transparent);">
+          <span class="sticker mb-3 inline-flex" style="background:var(--cream);"><i class="ri-hand-heart-line"></i> say hi</span>
+          <p class="font-display text-2xl mt-2" style="color:var(--cream);">Toeurng Sreyna</p>
+          <p class="text-sm font-bold mt-1" style="color:var(--cream); opacity:0.9;">Front-End Developer</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="md:col-span-7 reveal">
+      <p class="text-lg leading-relaxed font-semibold" style="opacity:0.8;">
+        For the past few years I've worked at the fun little overlap between design and code —
+        turning rough sketches into interfaces people actually enjoy clicking around in. I sweat
+        the small stuff: spacing, tap targets, that one hover animation that makes a button feel alive.
+      </p>
+      <p class="text-lg leading-relaxed mt-4 font-semibold" style="opacity:0.8;">
+        Outside client work, I make tiny generative-art toys and tinker with open-source component
+        kits — mostly as an excuse to keep playing with color and motion.
+      </p>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-8">
+        <span class="tag"><i class="ri-html5-line"></i> HTML / CSS</span>
+        <span class="tag"><i class="ri-javascript-line"></i> JavaScript</span>
+        <span class="tag"><i class="ri-reactjs-line"></i> React</span>
+        <span class="tag"><i class="ri-water-flash-line"></i> Tailwind</span>
+        <span class="tag"><i class="ri-figma-line"></i> Figma</span>
+        <span class="tag"><i class="ri-git-branch-line"></i> Git</span>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-5 mt-10">
+        <div class="card p-4" style="background:var(--mint-soft);">
+          <i class="ri-grid-line text-lg"></i>
+          <p class="font-display font-semibold text-sm mt-2 mb-1">Structure first</p>
+          <p class="text-xs font-semibold opacity-70 leading-relaxed">Every layout starts as a grid before it becomes a design.</p>
+        </div>
+        <div class="card p-4" style="background:var(--pink-soft);">
+          <i class="ri-ruler-2-line text-lg"></i>
+          <p class="font-display font-semibold text-sm mt-2 mb-1">Built to scale</p>
+          <p class="text-xs font-semibold opacity-70 leading-relaxed">Components that hold up from mobile to widescreen.</p>
+        </div>
+        <div class="card p-4" style="background:var(--lavender-soft);">
+          <i class="ri-file-transfer-line text-lg"></i>
+          <p class="font-display font-semibold text-sm mt-2 mb-1">Clear handoff</p>
+          <p class="text-xs font-semibold opacity-70 leading-relaxed">Code and docs a team can pick up without guesswork.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="relative z-10 px-6 md:px-10 py-8 max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
+  <p class="text-xs font-bold opacity-50 flex items-center gap-1">© 2026 Toeurng Sreyna — made with <i class="ri-heart-3-fill" style="color:var(--pink);"></i> and a little grid</p>
+  <a href="#" class="text-xs font-bold opacity-50 hover:opacity-100 flex items-center gap-1"><i class="ri-arrow-up-line"></i> Back to top</a>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
